@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#05040b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Зарница: три яруса</title>
+<style>
+html,body{margin:0;height:100%;background:#05040b;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+canvas,#scan{display:block;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+#p{image-rendering:crisp-edges;image-rendering:pixelated;display:none}
+#scan{display:none;pointer-events:none}
+body.retro #p,body.retro #scan{display:block}
+body.retro #c{display:none}
+#rot{display:none;position:absolute;left:0;right:0;bottom:14px;text-align:center;color:#ffd76a;font:bold 17px Georgia,serif;pointer-events:none}
+@media (orientation:portrait) and (pointer:coarse){#rot{display:block}}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas><canvas id="p"></canvas><div id="scan"></div><div id="rot">Поверни телефон боком — так удобнее</div>
+<script>
