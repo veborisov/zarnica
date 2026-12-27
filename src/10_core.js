@@ -1,5 +1,6 @@
 "use strict";
 /* Зарница: три яруса — своя аркада про фонарщицу. index.html собирается из src/ скриптом build.sh */
+const VER='2.0'; // номер версии: виден на заставке и на плитке moyto.ru (version.json пишет build.sh); поднимать при каждой выкладке
 let W=960;
 const H=540,G=1700,RUN=260,JUMP=640,RS=3,TAU=Math.PI*2;
 const $=id=>document.getElementById(id);

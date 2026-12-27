@@ -104,6 +104,7 @@ function title(){
   if((time*1.6|0)%2)text(touch?'Коснись, чтобы начать':(retro?'Нажми X':'Нажми X или Enter'),W/2,288,22,'#ffffff',.5);
   panel(W/2-190,322,380,172);text('Лучшие походы',W/2,332,18,'#ffd76a',.5);records(W/2,360,retro?18:17,25);
   text(touch?'Найди шесть звёзд в тайниках':'← → ярус · Z прыжок · X чары · V старый экран',W/2,508,15,'#c8c0e8',.5);
+  text('v'+VER,W-12,512,14,'#a79fd0',1);
 }
 function titleTap(p){
   for(let i=0;i<3;i++)if(p[0]>cardX(i)&&p[0]<cardX(i)+190&&p[1]>170&&p[1]<280){
